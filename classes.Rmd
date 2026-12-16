@@ -117,14 +117,13 @@ PSY307: Personality Psychology
 </h1>  
 
 
-Personality psychology is the scientific study of how and why people differ from one another. Why do some people crave constant social connection, while others prefer to recharge by themselves? Why are some people especially curious and eager to try new things, while others prefer comfort and routine? Why are some people able to stay calm in a stressful situation, while others freeze up or panic? Personality psychologists seek to understand the traits, motivations, abilities, emotions, and beliefs that make each person unique and to explain how those differences impact our lives. In this course, you'll gain a clearer understanding of who you are and the forces that have shaped you, while also developing an appreciation for the immense richness and depth of human differences. Our course is divided into three units. The first unit explores foundational questions about personality, including how it is defined, measured, and judged, and how it develops and changes across the lifespan. The second unit examines the biological basis of personality and explores cognitive and affective aspects such as intelligence, creativity, self-control, motivation, cognitive styles, and happiness. The third unit considers the influence that culture has on shaping personality, examines differences in worldviews, moral beliefs, and values, and explores the impact that personality has on our relationships and mental health.
+Personality psychology is the scientific study of how and why people differ from one another. Why do some people crave constant social connection, while others prefer independence and self-reliance? Why are some people especially curious and eager to try new things, while others prefer comfort and routine? And how do fundamental differences like these impact the lives we lead and the things that bring us happiness and personal fulfilment? Personality psychologists seek to understand the traits, beliefs, values, motives, and abilities that make each person unique and to explain how those differences influence our thoughts, feelings, and experiences. In this course, I hope you gain a clearer understanding of who you are and the forces that have shaped you, while also developing an appreciation for and language to describe the immense richness and depth of human differences. Our course is divided into three units. The first unit explores foundational questions about personality, including how it is defined and measured, and how it develops and changes across the lifespan. The second unit examines personality more broadly defined, including our primal beliefs, personal and moral values, motives, and life stories. The third unit considers the impact our personality has on our lives, including our mental well-being, relationships, and work.
 
-
-<a href="https://sdimakis.github.io/Fall%202025%20PSY307%20Syllabus.pdf"
+<a href="https://sdimakis.github.io/F26_Personality.pdf"
    target="_blank"
    class="btn"
    style="color: #599d81; border-color: black;">
-  <i class="fa-solid fa-file-lines"></i> Fall 2025 Syllabus
+  <i class="fa-solid fa-file-lines"></i> Fall 2026 Syllabus
 </a>
 
 
